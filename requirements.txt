@@ -1,0 +1,26 @@
+# transcription & audio
+ffmpeg-python
+pydub
+numpy
+soundfile
+
+# Whisper / faster-whisper
+faster-whisper==1.2.1
+sentencepiece
+
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchaudio==2.5.1+cu121
+
+# NLP / summarization
+transformers
+tiktoken
+groq
+
+# Discord bot
+# Red-DiscordBot==3.5.10
+# discord.py==2.4.0
+# PyNaCl==1.6.1
+
+# util
+pyyaml
