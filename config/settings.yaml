@@ -1,0 +1,23 @@
+transcription:
+  model_size: "large"
+  device: "cuda"
+  device_index: 0
+  compute_type: "float16"
+  beam_size: 5
+  language: "fr"
+  min_duration: 0.1
+  min_text_length: 2
+
+audio:
+  sample_rate: 16000
+  chunk_seconds: 900
+
+filters:
+  llm_client: "llama3"
+  keywords_file: ../config/irrelevant_keywords.txt
+
+summarizer:
+    model: "llama3.1"
+    max_chunk_tokens: 3000
+    max_output_tokens: 1200
+    llm_url: "http://localhost:11434/api/generate"
